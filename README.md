@@ -1,20 +1,20 @@
 # 놀러가자 | 국내 여행지 탐색과 가이드 예약
 
-**[발표 자료 보기 (PDF)](docs/%EB%86%80%EB%9F%AC%EA%B0%80%EC%9E%90%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8pdf.pdf)** · **[시연 영상 바로 보기 (4분 35초)](#시연-영상)**
+**[발표 자료 보기 (PDF)](docs/%EB%86%80%EB%9F%AC%EA%B0%80%EC%9E%90%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8pdf.pdf)**
 
 국내 여행지를 지역과 키워드로 찾아보고, 가이드를 선택해 날짜와 인원을 정한 뒤 테스트 결제를 진행하는 웹 서비스입니다.
+
+## 시연 영상 · 약 4분 35초
+
+https://github.com/user-attachments/assets/60b5c4eb-202e-4806-a3e1-e94482d5f557
+
+[영상 원본 다운로드 (MP4 · 약 202 MB)](https://github.com/suhwan-yeh/Project_nolleogaja/releases/download/portfolio-media/Project_nollegaja1.mp4)
 
 **배수환 · 부팀장**
 
 2026.09.21 ~ 2026.10.25 · KH정보교육원 세미 프로젝트 · 4인 팀
 
 여행지 조회와 가이드 예약·결제, 한·영·일 번역, 회원 실시간 채팅을 담당했습니다. 가이드 예약에서는 **같은 날짜의 중복 주문**을 DB 제약으로 처리하고, 테스트 결제에서는 **금액 검증과 중복 승인 방지**를 서버에 구현했습니다.
-
-## 시연 영상
-
-https://github.com/user-attachments/assets/60b5c4eb-202e-4806-a3e1-e94482d5f557
-
-[영상 원본 다운로드 (MP4 · 약 202 MB)](https://github.com/suhwan-yeh/Project_nolleogaja/releases/download/portfolio-media/Project_nollegaja1.mp4)
 
 ## 담당 기능과 코드
 
